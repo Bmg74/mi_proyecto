@@ -1,0 +1,74 @@
+========================================================================
+  HORARIO DE OBSERVACION  -  ECLIPSE SOLAR 12-08-2026
+  Mirador embalse de Contreras · Villargordo del Cabriel (Valencia)
+  Horas en CEST (UTC+2)
+========================================================================
+
+  17:00  [PREP]  Salida hacia el mirador
+            Trayecto hasta el mirador sobre el embalse de Contreras (Villargordo del Cabriel, Valencia). Prever tráfico y aparcar con antelación. Llevar agua, comida y ropa de abrigo.
+
+  18:00  [PREP]  Llegada y montaje de equipos
+            Instalar trípode y cámara orientados hacia az. 276-285 deg (ONO). Montar filtro solar certificado. Comprobar gafas de eclipse (ISO 12312-2). Cargar baterias y verificar tarjeta SD.
+
+  19:00  [PREP]  Comprobacion final de equipos
+            El sol esta a ~22 deg de altura, az ~270 deg. Enfocar y encuadrar el disco solar con el filtro puesto. Confirmar ajustes de exposicion para fotosfera brillante y para el maximo (muy tenue). Revisar configuracion de video si procede.
+
+  19:23  [!]     AVISO: el eclipse comienza en 15 minutos
+            Sol a 16 deg de altura, az 277 deg. Ponerse las gafas de eclipse. Iniciar grabacion de video si se desea.
+
+  19:33  [!]     AVISO: el eclipse comienza en 5 minutos
+            Ultimo momento para ajustar encuadre. Manos libres y gafas puestas.
+
+------------------------------------------------------------------------
+  19:38  [C1]    C1 - Inicio del eclipse parcial  [19:38:20]
+            La Luna hace su primer contacto exterior con el Sol. Alt. sol: 15.5 deg  |  Az: 276.6 deg (ONO). Usar SIEMPRE gafas de eclipse a partir de este momento. La mota oscura en el limbo solar ira creciendo.
+
+  20:00  [-->]   ~25% del disco solar cubierto
+            Oscurecimiento calculado: 28%  |  Alt. sol: 11.4 deg  |  El cielo empieza a adquirir un tono inusual.
+
+  20:10  [-->]   ~50% del disco solar cubierto
+            Oscurecimiento calculado: 48%  |  Alt. sol: 9.5 deg  |  El cielo empieza a adquirir un tono inusual.
+
+  20:20  [-->]   ~75% del disco solar cubierto
+            Oscurecimiento calculado: 71%  |  Alt. sol: 7.6 deg  |  El cielo empieza a adquirir un tono inusual.
+
+  20:23  [!]     AVISO: el maximo se acerca (10 min)
+            El cielo oscurece de forma notable. Venus (az ~270 deg) y Jupiter (az ~295 deg) pueden volverse visibles. Temperatura ambiente descendra varios grados.
+
+  20:30  [-->]   ~90% del disco solar cubierto
+            Oscurecimiento calculado: 95%  |  Alt. sol: 5.7 deg  |  El cielo empieza a adquirir un tono inusual.
+
+  20:30  [!]     AVISO CRITICO: maximo en 3 minutos
+            Oscuridad de crepusculo profundo. Horizonte 360 deg anaranjado. NO retirar las gafas aunque parezca noche: el hilo de fotosfera restante es invisible a simple vista pero danina para la retina.
+
+------------------------------------------------------------------------
+  20:33  [MAX]   MAXIMO del eclipse  [20:33:11]
+            Magnitud: 0.9997  |  Oscurecimiento: 99.99%
+            Alt. sol: 5.2 deg  |  Az: 284.9 deg (ONO)
+            Perlas de Baily / hilo de fotosfera durante ~3-5 segundos.
+            Venus (~az 270 deg) y Jupiter (~az 295 deg) visibles a simple vista.
+            SEGUIR CON LAS GAFAS EN TODO MOMENTO. Solo a 5-10 km al norte habria totalidad completa (sol negro y corona visible).
+
+  20:43  [-->]   El eclipse retrocede; la Luna se aleja
+            El oscurecimiento disminuye gradualmente. El cielo recupera luminosidad. Mantener las gafas puestas mientras el sol sea visible.
+
+  21:00  [!]     AVISO: puesta de sol en 5 minutos (eclipse activo)
+            Az. de puesta: 290 deg. El sol se pondra todavia con 27% del disco cubierto. Buscar linea de horizonte despejada hacia el ONO. Con el horizonte real de cerros la desaparicion puede ser ~21:01.
+
+------------------------------------------------------------------------
+  21:05  [SOL]   Puesta de sol geometrica  [21:05:41]
+            El sol desaparece bajo el horizonte con 27% del disco todavia cubierto. Az: 290 deg.
+            A partir de aqui se pueden quitar las gafas de eclipse: el sol ya no es visible. La fase parcial continua bajo el horizonte.
+
+------------------------------------------------------------------------
+  21:24  [C4]    C4 - Fin oficial del eclipse  [21:24:39]
+            La Luna completa el ultimo contacto exterior con el Sol (alt. sol -4.2 deg, az 293.1 deg — bajo el horizonte). El eclipse ha terminado oficialmente.
+
+  21:25  [PREP]  Recogida de equipos
+            Con la luz del crepusculo recoger trípode y accesorios. Revisar capturas antes de marcharse. Recordar desmontar el filtro solar de la camara.
+
+------------------------------------------------------------------------
+  SEGURIDAD: usar gafas ISO 12312-2 durante TODA la fase parcial.
+  Con 99,99% de oscurecimiento el hilo de fotosfera restante
+  puede causar dano ocular permanente en segundos.
+========================================================================

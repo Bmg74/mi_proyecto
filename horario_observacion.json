@@ -1,0 +1,114 @@
+{
+  "fecha": "2026-08-12",
+  "zona_horaria": "CEST (UTC+2)",
+  "eventos": [
+    {
+      "hora": "17:00",
+      "tipo": "preparacion",
+      "titulo": "Salida hacia el mirador",
+      "notas": "Trayecto hasta el mirador sobre el embalse de Contreras (Villargordo del Cabriel, Valencia). Prever tráfico y aparcar con antelación. Llevar agua, comida y ropa de abrigo."
+    },
+    {
+      "hora": "18:00",
+      "tipo": "preparacion",
+      "titulo": "Llegada y montaje de equipos",
+      "notas": "Instalar trípode y cámara orientados hacia az. 276-285 deg (ONO). Montar filtro solar certificado. Comprobar gafas de eclipse (ISO 12312-2). Cargar baterias y verificar tarjeta SD."
+    },
+    {
+      "hora": "19:00",
+      "tipo": "preparacion",
+      "titulo": "Comprobacion final de equipos",
+      "notas": "El sol esta a ~22 deg de altura, az ~270 deg. Enfocar y encuadrar el disco solar con el filtro puesto. Confirmar ajustes de exposicion para fotosfera brillante y para el maximo (muy tenue). Revisar configuracion de video si procede."
+    },
+    {
+      "hora": "19:23",
+      "tipo": "aviso",
+      "titulo": "AVISO: el eclipse comienza en 15 minutos",
+      "notas": "Sol a 16 deg de altura, az 277 deg. Ponerse las gafas de eclipse. Iniciar grabacion de video si se desea."
+    },
+    {
+      "hora": "19:33",
+      "tipo": "aviso",
+      "titulo": "AVISO: el eclipse comienza en 5 minutos",
+      "notas": "Ultimo momento para ajustar encuadre. Manos libres y gafas puestas."
+    },
+    {
+      "hora": "19:38",
+      "tipo": "contacto",
+      "titulo": "C1 - Inicio del eclipse parcial  [19:38:20]",
+      "notas": "La Luna hace su primer contacto exterior con el Sol. Alt. sol: 15.5 deg  |  Az: 276.6 deg (ONO). Usar SIEMPRE gafas de eclipse a partir de este momento. La mota oscura en el limbo solar ira creciendo."
+    },
+    {
+      "hora": "20:00",
+      "tipo": "progreso",
+      "titulo": "~25% del disco solar cubierto",
+      "notas": "Oscurecimiento calculado: 28%  |  Alt. sol: 11.4 deg  |  El cielo empieza a adquirir un tono inusual."
+    },
+    {
+      "hora": "20:10",
+      "tipo": "progreso",
+      "titulo": "~50% del disco solar cubierto",
+      "notas": "Oscurecimiento calculado: 48%  |  Alt. sol: 9.5 deg  |  El cielo empieza a adquirir un tono inusual."
+    },
+    {
+      "hora": "20:20",
+      "tipo": "progreso",
+      "titulo": "~75% del disco solar cubierto",
+      "notas": "Oscurecimiento calculado: 71%  |  Alt. sol: 7.6 deg  |  El cielo empieza a adquirir un tono inusual."
+    },
+    {
+      "hora": "20:23",
+      "tipo": "aviso",
+      "titulo": "AVISO: el maximo se acerca (10 min)",
+      "notas": "El cielo oscurece de forma notable. Venus (az ~270 deg) y Jupiter (az ~295 deg) pueden volverse visibles. Temperatura ambiente descendra varios grados."
+    },
+    {
+      "hora": "20:30",
+      "tipo": "progreso",
+      "titulo": "~90% del disco solar cubierto",
+      "notas": "Oscurecimiento calculado: 95%  |  Alt. sol: 5.7 deg  |  El cielo empieza a adquirir un tono inusual."
+    },
+    {
+      "hora": "20:30",
+      "tipo": "aviso",
+      "titulo": "AVISO CRITICO: maximo en 3 minutos",
+      "notas": "Oscuridad de crepusculo profundo. Horizonte 360 deg anaranjado. NO retirar las gafas aunque parezca noche: el hilo de fotosfera restante es invisible a simple vista pero danina para la retina."
+    },
+    {
+      "hora": "20:33",
+      "tipo": "maximo",
+      "titulo": "MAXIMO del eclipse  [20:33:11]",
+      "notas": "Magnitud: 0.9997  |  Oscurecimiento: 99.99%\nAlt. sol: 5.2 deg  |  Az: 284.9 deg (ONO)\nPerlas de Baily / hilo de fotosfera durante ~3-5 segundos.\nVenus (~az 270 deg) y Jupiter (~az 295 deg) visibles a simple vista.\nSEGUIR CON LAS GAFAS EN TODO MOMENTO. Solo a 5-10 km al norte habria totalidad completa (sol negro y corona visible)."
+    },
+    {
+      "hora": "20:43",
+      "tipo": "progreso",
+      "titulo": "El eclipse retrocede; la Luna se aleja",
+      "notas": "El oscurecimiento disminuye gradualmente. El cielo recupera luminosidad. Mantener las gafas puestas mientras el sol sea visible."
+    },
+    {
+      "hora": "21:00",
+      "tipo": "aviso",
+      "titulo": "AVISO: puesta de sol en 5 minutos (eclipse activo)",
+      "notas": "Az. de puesta: 290 deg. El sol se pondra todavia con 27% del disco cubierto. Buscar linea de horizonte despejada hacia el ONO. Con el horizonte real de cerros la desaparicion puede ser ~21:01."
+    },
+    {
+      "hora": "21:05",
+      "tipo": "puesta_sol",
+      "titulo": "Puesta de sol geometrica  [21:05:41]",
+      "notas": "El sol desaparece bajo el horizonte con 27% del disco todavia cubierto. Az: 290 deg.\nA partir de aqui se pueden quitar las gafas de eclipse: el sol ya no es visible. La fase parcial continua bajo el horizonte."
+    },
+    {
+      "hora": "21:24",
+      "tipo": "fin",
+      "titulo": "C4 - Fin oficial del eclipse  [21:24:39]",
+      "notas": "La Luna completa el ultimo contacto exterior con el Sol (alt. sol -4.2 deg, az 293.1 deg — bajo el horizonte). El eclipse ha terminado oficialmente."
+    },
+    {
+      "hora": "21:25",
+      "tipo": "preparacion",
+      "titulo": "Recogida de equipos",
+      "notas": "Con la luz del crepusculo recoger trípode y accesorios. Revisar capturas antes de marcharse. Recordar desmontar el filtro solar de la camara."
+    }
+  ]
+}
